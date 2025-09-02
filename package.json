@@ -1,0 +1,21 @@
+{
+  "name": "w1sp-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kevin-Edin/w1sp-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kevin-Edin/w1sp-test/issues"
+  },
+  "homepage": "https://github.com/Kevin-Edin/w1sp-test#readme"
+}
